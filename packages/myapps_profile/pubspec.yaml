@@ -1,6 +1,6 @@
 name: myapps_profile
 description: Shared My Apps profile repository and avatar components.
-version: 0.1.8
+version: 0.1.9
 publish_to: none
 environment:
   sdk: ^3.11.3
@@ -11,6 +11,7 @@ dependencies:
   image: ^4.8.0
   path: ^1.9.0
   uuid: ^4.5.1
+  material_ui: ^1.0.0
 dev_dependencies:
   flutter_test:
     sdk: flutter

@@ -24,7 +24,7 @@ def main():
                     assert (tree / relative.parent / target).exists(), f'Broken link: {relative}: {link}'
     index = (trees[0] / 'functions/INDEX.md').read_text()
     for source in (root / 'packages').glob('*/lib/src/*.dart'):
-        assert str(source.relative_to(root)) in index, f'Missing source: {source}'
+        assert source.relative_to(root).as_posix() in index, f'Missing source: {source}'
     print(f'Documentation mirrors verified: {len(paths[0])} pages per language')
 
 

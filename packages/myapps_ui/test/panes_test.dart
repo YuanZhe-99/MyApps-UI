@@ -1,5 +1,5 @@
 import 'dart:ui' show DisplayFeature, DisplayFeatureState, DisplayFeatureType;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:myapps_ui/myapps_ui.dart';
 

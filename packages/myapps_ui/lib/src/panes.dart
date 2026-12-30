@@ -1,6 +1,6 @@
 import 'dart:math' as math;
 import 'dart:ui' show DisplayFeature, DisplayFeatureState, DisplayFeatureType;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'navigation.dart';
 
 /// A scaffold-body adapter for application-designed master/detail regions.

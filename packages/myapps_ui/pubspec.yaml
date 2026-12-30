@@ -1,6 +1,6 @@
 name: myapps_ui
 description: Shared My Apps theme construction.
-version: 0.1.8
+version: 0.1.9
 publish_to: none
 environment:
   sdk: ^3.11.3
@@ -8,6 +8,8 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  material_ui: ^1.0.0
+  cupertino_ui: ^1.0.0
 dev_dependencies:
   flutter_test:
     sdk: flutter

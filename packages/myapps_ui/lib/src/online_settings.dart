@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// An endpoint URL text field that validates its scheme and host.
 class MyAppsEndpointField extends StatefulWidget {

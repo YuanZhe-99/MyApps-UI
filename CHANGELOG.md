@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.9 - 2026-12-29
+
+Theme, navigation, profile and settings controls use Flutter's standalone
+`material_ui` and `cupertino_ui` libraries. Consumers should use matching
+theme types and localization delegates. Keep stored appearance choices and
+layout thresholds unchanged. Normalize source paths in the Windows docs check.
+
 ## 0.1.8
 
 Generic online API settings primitives: validated endpoint field, obscured secret

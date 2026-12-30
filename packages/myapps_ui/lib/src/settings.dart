@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A heading followed by application-owned settings rows.
 class MyAppsSettingsSection extends StatelessWidget {

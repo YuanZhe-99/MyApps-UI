@@ -2,8 +2,11 @@
 
 Wide-screen pane partitioning is documented in [panes.md](panes.md).
 
-Three packages ship from one repository and share a version. `myapps_ui` depends
-only on Flutter; `myapps_adaptive` imports only Dart core. Neither owns persistence,
+Three packages ship from one repository and share a version. `myapps_ui` uses
+Flutter's `material_ui` and `cupertino_ui` packages. `myapps_profile` uses
+`material_ui` for its controls. Consumers should import the same design libraries
+for theme types and localization delegates. `myapps_adaptive` imports only Dart core.
+The UI and adaptive packages do not own persistence,
 routing, localization or Riverpod providers. Apps retain their public theme facade
 and layout entry point, supplying brand colors and page-specific constraints.
 
