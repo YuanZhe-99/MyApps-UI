@@ -10,6 +10,11 @@ implementation to confirm behavior before editing.
 
 ## Workflow
 
+While iterating, test the changed package with `dart test` or, for Flutter packages
+with resolved dependencies, `flutter test --no-pub`. Include consumers of changed exports.
+Keep caches by default and discard temporary render captures after review. Full package,
+CI and release checks still apply.
+
 - Fetch both remotes and check divergence before editing.
 - Preserve unrelated work and keep changes scoped.
 - Keep shared docs independent of consumer lists and adoption status; document
